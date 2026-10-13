@@ -662,7 +662,7 @@
   }
 
   .folder-cover { flex: 1; overflow: hidden; background: var(--bg2); }
-  .folder-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .folder-cover img { width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; }
 
   .folder-info { padding: 0.9rem 1.1rem 1.05rem; border-top: 1px solid var(--border); }
   .folder-info-top { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.3rem; }
@@ -1099,13 +1099,13 @@
 
 <!-- LIGHTBOX -->
 <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <img src="me.jpg" alt="Femi" />
+  <img src="me.webp" alt="Femi" decoding="async" />
 </div>
 
 <!-- NAV -->
 <nav>
   <div class="nav-left">
-    <img src="me.jpg" alt="Femi" class="nav-avatar" onclick="openLightbox()" />
+    <img src="me.webp" alt="Femi" class="nav-avatar" onclick="openLightbox()" decoding="async" />
     <span class="nav-logo-text">dev<span>.profile</span></span>
   </div>
   <ul class="nav-links">
@@ -1156,7 +1156,7 @@
         </div>
 
         <div class="hero-avatar-wrap">
-          <img src="me.jpg" alt="Femi" class="hero-avatar" onclick="openLightbox()" />
+          <img src="me.webp" alt="Femi" class="hero-avatar" onclick="openLightbox()" decoding="async" />
         </div>
       </div>
     </div>
@@ -1459,7 +1459,30 @@
   (function () {
     const projects = [
       {
-        id: 'langgraph-wa-agent', accent: '#00c8ff', banner: 'whatsapp-agent.jpg', badge: 'Live',
+        id: 'rubix', accent: '#35e5a0', banner: 'rubix-landing.webp', badge: 'Live',
+        name: 'Rubix', problem: 'AI Boundary Engine · Repository Decomposition · Architecture Risk',
+        desc: `Rubix turns repository-level reasoning into a reviewable service boundary map. It identifies bounded contexts, traces dependencies and data ownership, scores extraction risk, and recommends which service boundary to extract first.`,
+        stack: ['FastAPI', 'Python 3.14', 'React', 'LangGraph', 'Repository Analysis', 'Pydantic'],
+        links: [
+          { label: 'Live Demo', href: 'https://rubix-landing.pxxl.click', api: false },
+          { label: 'Production App', href: 'https://rubix.pxxl.click/', api: false },
+          { label: 'API', href: 'https://rubixbackend.pxxl.click/docs', api: true },
+          { label: 'GitHub', href: 'https://github.com/techbyFEMI/Rubix_backend', api: false }
+        ]
+      },
+      {
+        id: 'testgap', accent: '#8b82ff', banner: 'testgap-landing.webp', badge: 'Live',
+        name: 'TestGap Finder', problem: 'Python Test Coverage · Gap Prioritization · Verified Test Patches',
+        desc: `TestGap analyzes a Python repository's test baseline and coverage, ranks high-risk under-tested code, then drafts focused pytest tests. Candidate patches run in an isolated workspace and are available to review before they touch the original project.`,
+        stack: ['FastAPI', 'Python', 'React', 'LangGraph', 'pytest', 'coverage.py'],
+        links: [
+          { label: 'Live Demo', href: 'https://testgap.pxxl.click', api: false },
+          { label: 'API', href: 'https://testgap-agent.onrender.com/docs', api: true },
+          { label: 'GitHub', href: 'https://github.com/techbyFEMI/TestGap-Agent', api: false }
+        ]
+      },
+      {
+        id: 'langgraph-wa-agent', accent: '#00c8ff', banner: 'whatsapp-agent.webp', badge: 'Live',
         name: 'LangGraph WhatsApp Sales & SOP Agent', problem: 'B2B AI Automation · Conversational Sales · Workflow Guardrails',
         desc: `An autonomous 24/7 WhatsApp Business sales agent built on LangGraph designed to turn manual business SOPs into working automated agents. The agent classifies customer intent, handles product/service enquiries, negotiates pricing within strict floor limits, and de-escalates customer complaints while enforcing legal and brand guardrails before sending any message.`,
         aiNote: {
@@ -1478,7 +1501,7 @@
         ]
       },
       {
-        id: 'campuspay', accent: '#3b82f6', banner: 'campuspay.png', badge: 'Live',
+        id: 'campuspay', accent: '#3b82f6', banner: 'campuspay.webp', badge: 'Live',
         name: 'CampusPay', problem: 'Campus Fintech',
         desc: `A pre-paid campus payment platform that removes cash dependency and queue time from
           student-vendor transactions. Students fund a persistent virtual account, place orders,
@@ -1493,7 +1516,7 @@
         ]
       },
       {
-        id: 'cmpdx', accent: '#00ff9d', banner: 'cmpdx.png', badge: 'Live',
+        id: 'cmpdx', accent: '#00ff9d', banner: 'cmpdx.webp', badge: 'Live',
         name: 'CMPDx', problem: 'Accountability · Productivity Tracking · AI Coach',
         desc: `A squad-based accountability platform where daily progress is visible to everyone in your group —
           no hiding, no excuses. Members log tasks, maintain streaks, and compete on a live leaderboard.`,
@@ -1516,7 +1539,7 @@
         ]
       },
       {
-        id: 'gard', accent: '#ff6b35', banner: 'gardlanding2.png', badge: 'Live',
+        id: 'gard', accent: '#ff6b35', banner: 'gardlanding2.webp', badge: 'Live',
         name: 'GARD', problem: 'AI System · Contract Risk · Legal Automation',
         desc: `An AI agent that reads freelance contracts and automatically flags hidden risks, unfair clauses,
           and payment traps — before you sign. Surfaces exactly what's wrong and why, with suggested
@@ -1530,7 +1553,7 @@
         ]
       },
       {
-        id: 'health-risk-api', accent: '#00c8ff', banner: 'apiland2.png', badge: 'Live',
+        id: 'health-risk-api', accent: '#00c8ff', banner: 'apiland2.webp', badge: 'Live',
         name: 'Health Risk API', problem: 'REST API · Automated Scoring · Health Tech',
         desc: `A clinical-grade REST API that accepts patient vitals and lifestyle data, computes
           risk scores automatically, and returns structured, actionable health insights —
@@ -1542,7 +1565,7 @@
         ]
       },
       {
-        id: 'eductar', accent: '#a78bfa', banner: 'eductar landing.png', badge: 'Live',
+        id: 'eductar', accent: '#a78bfa', banner: 'eductar-landing.webp', badge: 'Live',
         name: 'Eductar', problem: 'Document Automation · AI Pipeline · PDF Processing',
         desc: `An AI-powered educational platform that ingests PDF lecture notes and restructures their content
           through Bloom's Taxonomy — turning raw slides into progressive, pedagogically sound learning material.
@@ -1594,7 +1617,7 @@
         const pos = posInOrder <= 2 ? String(posInOrder) : 'hidden';
         return `<div class="folder-card" data-id="${i}" data-pos="${pos}" style="--f-accent:${p.accent}">
             <div class="folder-tab">${String(i + 1).padStart(2, '0')}</div>
-            <div class="folder-cover"><img src="${p.banner}" alt="${p.name}" loading="lazy" /></div>
+            <div class="folder-cover"><img src="${p.banner}" alt="${p.name}" loading="lazy" decoding="async" /></div>
             <div class="folder-info">
               <div class="folder-info-top">
                 <span class="folder-name">${p.name}</span>
@@ -1672,7 +1695,7 @@
       const p = projects[idx];
       modalContent.style.setProperty('--p-accent', p.accent);
       modalContent.innerHTML = `
-        <div class="project-banner"><img src="${p.banner}" alt="${p.name}" /></div>
+        <div class="project-banner"><img src="${p.banner}" alt="${p.name}" decoding="async" /></div>
         <div class="project-body">
           <div class="project-meta">
             <span class="project-name">${p.name}</span>
