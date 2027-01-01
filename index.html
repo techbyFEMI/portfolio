@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="google-site-verification" content="ORkKzXmO8sngK1FbwinIIgx2HSlIjPlFOxHIw4S74xU" />
 <meta name="google-site-verification" content="76VWdSsOMul72ha_M550TWY8nFy7AVQ2XMma5UN1aD8" />
-<title>Femi — AI Backend Developer</title>
+<title>Sanusi Ibrahim — AI Backend Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,20 +14,20 @@
 
   :root {
     --bg:        #000000;
-    --bg2:       #0a0a0a;
-    --bg3:       #0f0f0f;
-    --border:    #1e2a38;
-    --border2:   #243040;
-    --dim:       #3a4a5c;
-    --muted:     #5a7080;
-    --text:      #c8d8e8;
-    --bright:    #e8f4ff;
-    --accent:    #00c8ff;
-    --accent2:   #00ff9d;
-    --accent3:   #ff6b35;
-    --accent4:   #a78bfa;
-    --warn:      #fbbf24;
-    --swagger:   #85ea2d;
+    --bg2:       #050505;
+    --bg3:       #0a0a0a;
+    --border:    #202020;
+    --border2:   #303030;
+    --dim:       #777777;
+    --muted:     #a0a0a0;
+    --text:      #d0d0d0;
+    --bright:    #ffffff;
+    --accent:    #ffffff;
+    --accent2:   #e0e0e0;
+    --accent3:   #bdbdbd;
+    --accent4:   #a8a8a8;
+    --warn:      #d8d8d8;
+    --swagger:   #ffffff;
     --font-mono: 'JetBrains Mono', monospace;
     --font-sans: 'Syne', sans-serif;
   }
@@ -81,7 +81,7 @@
     flex-shrink: 0;
     transition: box-shadow 0.2s;
   }
-  .nav-avatar:hover { box-shadow: 0 0 0 3px rgba(0,200,255,0.25); }
+  .nav-avatar:hover { box-shadow: 0 0 0 3px rgba(255,255,255,0.18); }
 
   .nav-logo-text {
     font-family: var(--font-sans);
@@ -210,7 +210,7 @@
     border-radius: 50%;
     object-fit: cover;
     border: 3px solid var(--accent);
-    box-shadow: 0 0 80px rgba(0,200,255,0.3);
+    box-shadow: 0 0 80px rgba(255,255,255,0.12);
     animation: popIn 0.25s ease;
   }
   @keyframes popIn {
@@ -329,13 +329,13 @@
     border-radius: 50%;
     object-fit: cover;
     border: 2px solid var(--accent);
-    box-shadow: 0 0 0 6px rgba(0,200,255,0.08), 0 0 40px rgba(0,200,255,0.12);
+    box-shadow: 0 0 0 6px rgba(255,255,255,0.05), 0 0 40px rgba(255,255,255,0.08);
     cursor: pointer;
     transition: box-shadow 0.3s, transform 0.3s;
     display: block;
   }
   .hero-avatar:hover {
-    box-shadow: 0 0 0 8px rgba(0,200,255,0.18), 0 0 60px rgba(0,200,255,0.2);
+    box-shadow: 0 0 0 8px rgba(255,255,255,0.12), 0 0 60px rgba(255,255,255,0.14);
     transform: scale(1.04);
   }
 
@@ -463,16 +463,6 @@
   }
   .hero-dot.active { background: var(--accent); width: 34px; }
 
-  .hero-swipe-hint {
-    display: none;
-    text-align: center;
-    margin-top: 0.9rem;
-    color: var(--dim);
-    font-size: 0.65rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-  }
-
   /* ── BUTTONS ─────────────────────────────────── */
   .btn {
     display: inline-flex;
@@ -494,8 +484,8 @@
     font-weight: 600;
   }
   .btn-primary:hover {
-    background: #33d6ff;
-    box-shadow: 0 0 20px rgba(0,200,255,0.4);
+    background: #ffffff;
+    box-shadow: 0 0 20px rgba(255,255,255,0.18);
     transform: translateY(-1px);
   }
   .btn-ghost {
@@ -510,12 +500,12 @@
   }
   .btn-resume {
     background: var(--accent2);
-    color: #001a10;
+    color: #000000;
     font-weight: 600;
   }
   .btn-resume:hover {
-    background: #33ffb5;
-    box-shadow: 0 0 20px rgba(0,255,157,0.35);
+    background: #e0e0e0;
+    box-shadow: 0 0 20px rgba(255,255,255,0.12);
     transform: translateY(-1px);
   }
 
@@ -589,24 +579,9 @@
   }
   .tag:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
 
-  .tag-py    { color:#4ec9b0; border-color:#4ec9b040; background:#4ec9b010; }
-  .tag-fa    { color:#00c8ff; border-color:#00c8ff40; background:#00c8ff10; }
-  .tag-sa    { color:#ff6b35; border-color:#ff6b3540; background:#ff6b3510; }
-  .tag-pd    { color:#e879f9; border-color:#e879f940; background:#e879f910; }
-  .tag-or    { color:#fbbf24; border-color:#fbbf2440; background:#fbbf2410; }
-  .tag-pg    { color:#60a5fa; border-color:#60a5fa40; background:#60a5fa10; }
-  .tag-neon  { color:#00ff9d; border-color:#00ff9d40; background:#00ff9d10; }
-  .tag-redis { color:#ff6b6b; border-color:#ff6b6b40; background:#ff6b6b10; }
-  .tag-idx   { color:#a78bfa; border-color:#a78bfa40; background:#a78bfa10; }
-  .tag-part  { color:#a78bfa; border-color:#a78bfa40; background:#a78bfa10; }
-  .tag-ai    { color:#fbbf24; border-color:#fbbf2440; background:#fbbf2410; }
-  .tag-lc    { color:#00c8ff; border-color:#00c8ff40; background:#00c8ff10; }
-  .tag-ds    { color:#4ec9b0; border-color:#4ec9b040; background:#4ec9b010; }
-  .tag-d     { color:#60a5fa; border-color:#60a5fa40; background:#60a5fa10; }
-  .tag-rn    { color:#00ff9d; border-color:#00ff9d40; background:#00ff9d10; }
-  .tag-gh    { color:#e2e8f0; border-color:#e2e8f040; background:#e2e8f008; }
-  .tag-fb    { color:#ffca28; border-color:#ffca2840; background:#ffca2810; }
-  .tag-nomba { color:#ff6b6b; border-color:#ff6b6b40; background:#ff6b6b10; }
+  .tag-py, .tag-fa, .tag-sa, .tag-pd, .tag-or, .tag-pg, .tag-neon, .tag-redis,
+  .tag-idx, .tag-part, .tag-ai, .tag-lc, .tag-ds, .tag-d, .tag-rn, .tag-gh,
+  .tag-fb, .tag-nomba { color:var(--text); border-color:var(--border2); background:rgba(255,255,255,0.04); }
 
   /* ── PROJECTS ─────────────────────────────────── */
   #projects { background: var(--bg); }
@@ -677,8 +652,8 @@
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--f-accent, var(--accent));
-    background: rgba(0,200,255,0.08);
-    border: 1px solid var(--f-accent, rgba(0,200,255,0.3));
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--f-accent, rgba(255,255,255,0.2));
     padding: 0.25rem 0.6rem;
     border-radius: 20px;
     opacity: 0;
@@ -844,10 +819,10 @@
     border-radius: 3px;
     font-weight: 600;
   }
-  .badge-live    { background: rgba(0,255,157,0.15); color:var(--accent2); border:1px solid rgba(0,255,157,0.3); }
-  .badge-partial { background: rgba(251,191,36,0.1);  color:var(--warn);   border:1px solid rgba(251,191,36,0.3); }
-  .badge-dev     { background: rgba(167,139,250,0.1); color:var(--accent4);border:1px solid rgba(167,139,250,0.3); }
-  .badge-hack    { background: rgba(255,107,53,0.1);  color:var(--accent3);border:1px solid rgba(255,107,53,0.3); }
+  .badge-live    { background: rgba(255,255,255,0.08); color:var(--bright); border:1px solid rgba(255,255,255,0.2); }
+  .badge-partial { background: rgba(255,255,255,0.05); color:var(--warn); border:1px solid rgba(255,255,255,0.16); }
+  .badge-dev     { background: rgba(255,255,255,0.05); color:var(--accent4);border:1px solid rgba(255,255,255,0.16); }
+  .badge-hack    { background: rgba(255,255,255,0.05); color:var(--accent3);border:1px solid rgba(255,255,255,0.16); }
 
   .project-problem {
     font-size: 0.72rem;
@@ -940,23 +915,23 @@
     color: var(--accent);
     text-decoration: none;
     padding: 0.35rem 0.75rem;
-    border: 1px solid rgba(0,200,255,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
     border-radius: 4px;
     transition: all 0.2s;
     white-space: nowrap;
   }
   .proj-link:hover {
-    background: rgba(0,200,255,0.08);
+    background: rgba(255,255,255,0.04);
     border-color: var(--accent);
     color: var(--bright);
   }
 
   .proj-link.api-link {
     color: var(--swagger);
-    border-color: rgba(133,234,45,0.35);
+    border-color: rgba(255,255,255,0.2);
   }
   .proj-link.api-link:hover {
-    background: rgba(133,234,45,0.08);
+    background: rgba(255,255,255,0.04);
     border-color: var(--swagger);
     color: var(--swagger);
   }
@@ -1084,7 +1059,6 @@
     .project-links { flex-direction: row; }
     .nav-toggle { display: flex; }
     .hero-nav-arrow { display: none; }
-    .hero-swipe-hint { display: block; }
     .resume-facts { grid-template-columns: 1fr 1fr; }
     .folder-stack { height: 400px; }
     .folder-nav-arrow { display: none; }
@@ -1093,184 +1067,211 @@
   @media (min-width: 641px) {
     .nav-avatar { display: none; }
   }
+
+  /* ── HORIZONTAL PORTFOLIO PANELS ─────────────── */
+  html, body { width: 100%; height: 100%; overflow: hidden; }
+  body { overscroll-behavior: none; }
+  #panels {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  #panels::-webkit-scrollbar { display: none; }
+  .page-panel {
+    position: relative;
+    flex: 0 0 100vw;
+    width: 100vw;
+    height: 100dvh;
+    min-height: 420px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    scrollbar-width: none;
+  }
+  .page-panel::-webkit-scrollbar { display: none; }
+  #hero {
+    min-height: 0;
+    height: 100dvh;
+    padding: 1.25rem 0 3.7rem;
+    background: #000;
+  }
+  #hero .hero-track { height: 100%; overflow: hidden; }
+  #hero .hero-slide { height: 100%; padding-inline: clamp(1.5rem, 8vw, 8rem); }
+  #hero .hero-content { max-width: 1180px; margin-inline: auto; gap: clamp(2rem, 7vw, 7rem); }
+  #hero .hero-name { max-width: 760px; font-size: 6rem; line-height: 1.03; letter-spacing: 0; }
+  #hero .hero-title { margin: .8rem 0 1.3rem; font-size: clamp(1.05rem, 2vw, 1.35rem); }
+  #hero .hero-bio { margin-bottom: 1.2rem; max-width: 520px; }
+  #hero .hero-cta { margin-bottom: 1.1rem; }
+  #hero .hero-avatar { width: clamp(190px, 24vw, 280px); height: clamp(190px, 24vw, 280px); }
+  #hero .hero-controls { position: absolute; left: 0; right: 0; bottom: .7rem; margin: 0; }
+  #hero .resume-slide-inner { max-width: 1180px; margin-inline: auto; }
+  #work-panel { display: flex; flex-direction: column; justify-content: center; padding: clamp(1rem, 3vh, 2.25rem) clamp(1.25rem, 7vw, 7rem) 2.75rem; background: #000; }
+  .work-panel-inner { width: min(100%, 1130px); margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: clamp(.75rem, 2vh, 1.25rem); }
+  .work-panel-projects { width: min(100%, 790px); }
+  #projects { min-width: 0; padding: 0; background: transparent; }
+  #projects .section-header { width: 100%; margin-bottom: .8rem; }
+  #projects .section-num { color: var(--accent2); }
+  #projects .section-title { font-size: clamp(1.6rem, 3vw, 2.5rem); }
+  .folder-stage { max-width: 410px; width: 100%; margin: 1.15rem auto 0; }
+  .folder-stack { height: clamp(270px, 47vh, 410px); }
+  .folder-controls { margin-top: 1rem; }
+  .folder-hint { margin-top: .55rem; }
+  #stack { width: min(100%, 790px); min-width: 0; background: transparent; padding: 0; }
+  #stack .section-header { margin-bottom: 1rem; }
+  #stack .section-num { color: var(--accent2); }
+  #stack .section-title { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+  .stack-marquee { position: relative; overflow: hidden; width: 100%; padding: 1rem 0; mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
+  .stack-marquee-track { width: max-content; display: flex; align-items: center; gap: 1.1rem; animation: stackTravel 30s linear infinite; }
+  @media (hover: hover) and (pointer: fine) {
+    #stack:hover .stack-marquee-track { animation-play-state: paused; }
+  }
+  .stack-mark { min-width: 112px; height: 64px; display: flex; align-items: center; gap: .7rem; padding: .7rem .8rem; background: #0c0d0f; border: 1px solid var(--border); opacity: .38; animation: logoAppear 4.8s ease-in-out infinite; }
+  .stack-mark:nth-child(8n + 2) { animation-delay: -.6s; }
+  .stack-mark:nth-child(8n + 3) { animation-delay: -1.2s; }
+  .stack-mark:nth-child(8n + 4) { animation-delay: -1.8s; }
+  .stack-mark:nth-child(8n + 5) { animation-delay: -2.4s; }
+  .stack-mark:nth-child(8n + 6) { animation-delay: -3s; }
+  .stack-mark:nth-child(8n + 7) { animation-delay: -3.6s; }
+  .stack-mark:nth-child(8n) { animation-delay: -4.2s; }
+  .stack-mark img { width: 32px; height: 32px; flex: 0 0 32px; object-fit: contain; filter: grayscale(1) brightness(0) invert(1); }
+  .stack-mark img.technology-logo { filter: grayscale(1) invert(1); }
+  .stack-mark span { color: var(--text); white-space: nowrap; font-size: .68rem; }
+  .stack-mark .stack-glyph { width: 32px; height: 32px; flex: 0 0 32px; display: grid; place-items: center; border: 1px solid var(--muted); border-radius: 50%; color: var(--bright); font: 600 .68rem var(--font-mono); }
+  #stack .stack-line { height: 1px; position: relative; overflow: visible; }
+  @keyframes stackTravel { to { transform: translateX(-50%); } }
+  @keyframes logoAppear { 0%,100% { opacity: .28; transform: translateY(5px); } 45%,60% { opacity: 1; transform: translateY(0); } }
+  @media (prefers-reduced-motion: reduce) {
+    .stack-marquee-track, .stack-mark { animation: none; }
+  }
+  #contact.page-panel { display: flex; flex-direction: column; justify-content: center; padding: 2rem clamp(1.5rem, 11vw, 11rem) 4rem; background: #000; }
+  #contact .section-header { width: min(100%, 860px); margin: 0 auto 1.8rem; }
+  #contact .section-title { font-size: clamp(2.4rem, 6vw, 5rem); }
+  #contact .contact-inner { width: min(100%, 860px); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; }
+  #contact .contact-prompt { grid-column: 1; margin: 0 0 .8rem; }
+  #contact .contact-secondary { grid-column: 1; margin: 0 0 1.2rem; }
+  #contact .socials { grid-column: 1; display: grid; gap: .8rem; }
+  #contact .social-link { color: var(--text); }
+  #contact .contact-form-wrap { grid-column: 2; grid-row: 1 / span 3; margin: 0; padding: 1.4rem; background: #080808; border: 1px solid var(--border); border-radius: 8px; }
+  #contact footer { position: absolute; bottom: 0; left: 0; right: 0; }
+  .panel-nav {
+    position: fixed;
+    right: clamp(1.1rem, 4vw, 3rem);
+    bottom: 1rem;
+    z-index: 130;
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+  }
+  .panel-nav button { width: 34px; height: 34px; border: 1px solid var(--border2); border-radius: 50%; background: #080808; color: var(--text); cursor: pointer; }
+  .panel-nav button:hover { color: var(--bright); border-color: var(--muted); }
+  .panel-nav button:disabled { opacity: .35; cursor: default; }
+  .panel-count { min-width: 42px; color: var(--muted); text-align: center; font: .65rem var(--font-mono); }
+  @media (max-width: 760px) {
+    .page-panel { height: 100dvh; }
+    #hero { height: 100dvh; padding-top: .5rem; }
+    #hero .hero-content { gap: 1.5rem; }
+    #hero .hero-slide { padding-inline: 1.35rem; }
+    #hero .hero-avatar { width: 145px; height: 145px; }
+    #hero .hero-bio { font-size: .78rem; line-height: 1.65; }
+    #hero .hero-tag { margin-bottom: .8rem; }
+    #hero .hero-name { font-size: 3.35rem; }
+    #hero .hero-title { margin-bottom: .8rem; }
+    #hero .hero-controls { display: none; }
+    #hero .resume-slide-inner { padding-inline: 1.35rem; }
+    #work-panel { justify-content: flex-start; padding: 1.2rem 1rem 3.8rem; }
+    .work-panel-inner { gap: .9rem; }
+    #projects .section-header { margin-bottom: .35rem; }
+    #projects .section-title { font-size: 1.5rem; }
+    .folder-stack { height: min(43vh, 320px); min-height: 250px; }
+    .folder-stage { max-width: min(100%, 370px); margin-top: .9rem; }
+    .folder-controls { margin-top: .8rem; }
+    #stack .section-header { margin-bottom: .1rem; }
+    #stack .section-title { font-size: 1.35rem; }
+    .stack-marquee { padding: .4rem 0; }
+    .stack-mark { min-width: 100px; height: 52px; }
+    .stack-mark img { width: 26px; height: 26px; flex-basis: 26px; }
+    .stack-mark .stack-glyph { width: 26px; height: 26px; flex-basis: 26px; }
+    .stack-marquee-track { gap: .6rem; animation-duration: 25s; }
+    #contact.page-panel { justify-content: flex-start; padding: 12vh 1.35rem 4rem; }
+    #contact .contact-inner { display: block; }
+    #contact .socials { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin: 1.4rem 0; }
+    #contact .social-link { min-width: 0; height: 56px; justify-content: center; padding: 0; font-size: 0; }
+    #contact .social-icon { display: grid; place-items: center; font-size: 20px; line-height: 1; }
+    #contact .social-icon svg { width: 20px; height: 20px; }
+    #contact .contact-form-wrap { margin-top: 1.5rem; padding: 1rem; }
+    #contact footer { padding-inline: 1.35rem; }
+    .panel-nav { right: 1rem; bottom: .65rem; }
+  }
+  @media (min-width: 761px) and (max-width: 1050px) {
+    #hero .hero-name { font-size: 4rem; }
+    #hero .hero-avatar { width: 190px; height: 190px; }
+  }
+  @media (max-width: 420px) {
+    #hero .hero-content { gap: .8rem; }
+    #hero .hero-avatar { width: 108px; height: 108px; }
+    #hero .hero-name { font-size: 2.7rem; }
+    #hero .hero-bio { margin-bottom: .75rem; }
+    #hero .hero-cta { gap: .55rem; }
+    #hero .hero-cta .btn { padding: .65rem .85rem; font-size: .7rem; }
+    .folder-stack { min-height: 235px; height: 36vh; }
+  }
 </style>
 </head>
 <body>
 
 <!-- LIGHTBOX -->
 <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <img src="me.webp" alt="Femi" decoding="async" />
-</div>
-
-<!-- NAV -->
-<nav>
-  <div class="nav-left">
-    <img src="me.webp" alt="Femi" class="nav-avatar" onclick="openLightbox()" decoding="async" />
-    <span class="nav-logo-text">dev<span>.profile</span></span>
-  </div>
-  <ul class="nav-links">
-    <li><a href="#stack">stack</a></li>
-    <li><a href="#projects">projects</a></li>
-    <li><a href="#contact">contact</a></li>
-  </ul>
-  <div class="nav-status">
-    <span class="status-dot"></span>
-    open to work
-  </div>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
-    <span class="nav-toggle-line"></span>
-    <span class="nav-toggle-line"></span>
-    <span class="nav-toggle-line"></span>
-  </button>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <ul class="mobile-menu-links">
-    <li><a href="#stack">stack</a></li>
-    <li><a href="#projects">projects</a></li>
-    <li><a href="#contact">contact</a></li>
-  </ul>
+  <img src="me.webp" alt="Sanusi Ibrahim" decoding="async" />
 </div>
 
 <!-- HERO (slideable: intro + resume) -->
-<section id="hero">
+<main id="panels" aria-label="Portfolio pages">
+<section class="page-panel" id="hero" aria-label="Introduction">
   <div class="hero-track" id="heroTrack">
 
     <!-- Slide 1: intro -->
     <div class="hero-slide">
       <div class="hero-content">
         <div class="hero-text">
-          <span class="hero-tag">AI Backend Developer · Nigeria</span>
-          <h1 class="hero-name">Femi<span class="accent">.</span></h1>
-          <p class="hero-title">
-            I build <span class="hi">production-grade backend</span> systems.
-          </p>
+          <h1 class="hero-name">Sanusi Ibrahim<span class="accent">.</span></h1>
+          <p class="hero-title">Backend Engineer · AI Automation · API Design</p>
           <p class="hero-bio">
-            I build AI-driven backend systems. Using Python, FastAPI, and PostgreSQL, I design
-            scalable APIs and intelligent automation that turn complex workflows into working products.
+            I help businesses and founders move beyond manual work with dependable backend systems and practical AI automation. I find the real problem first, then build the right fix.
           </p>
           <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">view projects</a>
-            <a href="https://github.com/techbyFEMI" target="_blank" class="btn btn-ghost">GitHub</a>
+            <a href="Femi_Resume.pdf" download class="btn btn-primary">download resume</a>
+            <a href="https://github.com/techbyFEMI" target="_blank" rel="noreferrer" class="btn btn-ghost">GitHub</a>
           </div>
         </div>
 
         <div class="hero-avatar-wrap">
-          <img src="me.webp" alt="Femi" class="hero-avatar" onclick="openLightbox()" decoding="async" />
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 2: resume -->
-    <div class="hero-slide">
-      <div class="resume-slide-inner">
-        <div class="resume-col">
-          <span class="resume-eyebrow">Resume</span>
-          <h2 class="resume-heading">Femi<span class="accent">.</span></h2>
-          <p class="resume-subtitle">Sanusi Ibrahim · AI Backend Developer</p>
-          <p class="resume-summary">
-            I remove the manual, error-prone parts of commerce and operations — guaranteed payments,
-            automated order flow, AI agents that act instead of just chat.
-          </p>
-
-          <div class="resume-facts">
-            <div class="resume-fact">
-              <div class="resume-fact-label">Location</div>
-              <div class="resume-fact-value">Akure, Nigeria</div>
-            </div>
-            <div class="resume-fact">
-              <div class="resume-fact-label">Role</div>
-              <div class="resume-fact-value">AI Backend Developer</div>
-            </div>
-            <div class="resume-fact">
-              <div class="resume-fact-label">Education</div>
-              <div class="resume-fact-value">B.Sc. Data Science, FUTA (in progress)</div>
-            </div>
-            <div class="resume-fact">
-              <div class="resume-fact-label">Focus</div>
-              <div class="resume-fact-value">FastAPI · LangGraph · PostgreSQL</div>
-            </div>
-          </div>
-
-          <div class="resume-cta">
-            <a href="Femi_Resume.pdf" download class="btn btn-resume">download resume</a>
-            <a href="#projects" class="btn btn-ghost">see the work</a>
-          </div>
+          <img src="me.webp" alt="Sanusi Ibrahim" class="hero-avatar" onclick="openLightbox()" decoding="async" />
         </div>
       </div>
     </div>
 
   </div>
 
-  <div class="hero-controls">
-    <button class="hero-nav-arrow prev" id="heroPrev" aria-label="Previous slide">←</button>
-    <div class="hero-dots" id="heroDots">
-      <button class="hero-dot active" data-slide="0" aria-label="Slide 1: Intro"></button>
-      <button class="hero-dot" data-slide="1" aria-label="Slide 2: Resume"></button>
-    </div>
-    <button class="hero-nav-arrow next" id="heroNext" aria-label="Next slide">→</button>
-  </div>
-  <div class="hero-swipe-hint">swipe</div>
 </section>
 
-<!-- TECH STACK -->
-<section id="stack">
-  <div class="section-header reveal">
-    <span class="section-num">01</span>
-    <h2 class="section-title">Tech Stack</h2>
-    <div class="section-line"></div>
-  </div>
-  <div class="stack-grid">
-    <div class="stack-card reveal" style="--card-accent:#00c8ff;">
-      <div class="stack-card-label">Backend</div>
-      <div class="tags">
-        <span class="tag tag-py">Python</span>
-        <span class="tag tag-fa">FastAPI</span>
-        <span class="tag tag-sa">SQLAlchemy ORM</span>
-        <span class="tag tag-pd">Pydantic</span>
-      </div>
-    </div>
-    <div class="stack-card reveal" style="--card-accent:#60a5fa;">
-      <div class="stack-card-label">Databases</div>
-      <div class="tags">
-        <span class="tag tag-pg">PostgreSQL</span>
-        <span class="tag tag-neon">Neon</span>
-        <span class="tag tag-redis">Redis</span>
-        <span class="tag tag-idx">Indexing</span>
-        <span class="tag tag-part">Partitioning</span>
-      </div>
-    </div>
-    <div class="stack-card reveal" style="--card-accent:#fbbf24;">
-      <div class="stack-card-label">AI / ML</div>
-      <div class="tags">
-        <span class="tag tag-ai">LLM Integration</span>
-        <span class="tag tag-lc">Multi-model Chains</span>
-        <span class="tag tag-ds">Data Science</span>
-        <span class="tag tag-ai">LangGraph</span>
-        <span class="tag tag-or">OpenRouter</span>
-      </div>
-    </div>
-    <div class="stack-card reveal" style="--card-accent:#00ff9d;">
-      <div class="stack-card-label">DevOps & Infra</div>
-      <div class="tags">
-        <span class="tag tag-d">Docker</span>
-        <span class="tag tag-rn">Render</span>
-        <span class="tag tag-rn">Vercel</span>
-        <span class="tag tag-rn">Railway</span>
-        <span class="tag tag-gh">Git / GitHub</span>
-      </div>
-    </div>
-  </div>
-</section>
-
+<section class="page-panel" id="work-panel" aria-label="Projects and stack">
+<div class="work-panel-inner">
+<div class="work-panel-projects">
 <!-- PROJECTS -->
 <section id="projects">
   <div class="section-header reveal">
-    <span class="section-num">02</span>
-    <h2 class="section-title">Projects</h2>
+    <span class="section-num">01</span>
+    <h2 class="section-title">Selected projects</h2>
     <div class="section-line"></div>
   </div>
-
   <div class="folder-stage reveal">
     <div class="folder-stack" id="folderStack"></div>
     <div class="folder-controls">
@@ -1280,6 +1281,39 @@
     </div>
     <div class="folder-hint">swipe or tap the folder to open</div>
   </div>
+</section>
+</div>
+
+<!-- TECH STACK -->
+<section id="stack" aria-label="Technology stack">
+  <div class="section-header reveal">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Stack</h2>
+    <div class="section-line stack-line" aria-hidden="true">
+    </div>
+  </div>
+  <div class="stack-marquee" aria-label="Python, FastAPI, PostgreSQL, SQLAlchemy, Pydantic, LangGraph, Redis, Supabase">
+    <div class="stack-marquee-track">
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/python" alt="" /><span>Python</span></div>
+      <div class="stack-mark"><img src="fastapi-logo.svg" alt="" /><span>FastAPI</span></div>
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/postgresql" alt="" /><span>PostgreSQL</span></div>
+      <div class="stack-mark"><img class="technology-logo" src="sqlalchemy-logo.png" alt="" /><span>SQLAlchemy</span></div>
+      <div class="stack-mark"><img class="technology-logo" src="pydantic-logo.png" alt="" /><span>Pydantic</span></div>
+      <div class="stack-mark"><img class="technology-logo" src="langgraph-logo.png" alt="" /><span>LangGraph</span></div>
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/redis" alt="" /><span>Redis</span></div>
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/supabase" alt="" /><span>Supabase</span></div>
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/python" alt="" /><span>Python</span></div>
+      <div class="stack-mark"><img src="fastapi-logo.svg" alt="" /><span>FastAPI</span></div>
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/postgresql" alt="" /><span>PostgreSQL</span></div>
+      <div class="stack-mark"><img class="technology-logo" src="sqlalchemy-logo.png" alt="" /><span>SQLAlchemy</span></div>
+      <div class="stack-mark"><img class="technology-logo" src="pydantic-logo.png" alt="" /><span>Pydantic</span></div>
+      <div class="stack-mark"><img class="technology-logo" src="langgraph-logo.png" alt="" /><span>LangGraph</span></div>
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/redis" alt="" /><span>Redis</span></div>
+      <div class="stack-mark"><img src="https://cdn.simpleicons.org/supabase" alt="" /><span>Supabase</span></div>
+    </div>
+  </div>
+</section>
+</div>
 </section>
 
 <!-- PROJECT DETAIL MODAL -->
@@ -1296,7 +1330,7 @@
 </div>
 
 <!-- CONTACT -->
-<section id="contact">
+<section class="page-panel" id="contact">
   <div class="section-header reveal">
     <span class="section-num">03</span>
     <h2 class="section-title">Contact</h2>
@@ -1304,26 +1338,25 @@
   </div>
   <div class="contact-inner">
     <p class="contact-prompt reveal">
-      I'm <span class="hl">open to roles</span> as an AI/Backend Developer —
-      building scalable APIs and AI-powered products.
+      I’m open to backend engineering roles focused on API design, system design, and AI automation.
     </p>
     <p class="contact-secondary reveal">
-      Also open to freelance projects and collaborations alongside that. Find me on X or send a mail.
+      If a manual process is slowing your team down, tell me what’s happening. I’m glad to help find the right place to start.
     </p>
     <div class="socials reveal">
-      <a href="https://x.com/build_w_Femi" target="_blank" class="social-link" style="--s-color:#1d9bf0;">
+      <a href="https://x.com/build_w_Femi" target="_blank" rel="noreferrer" class="social-link" aria-label="X" style="--s-color:#ffffff;">
         <span class="social-icon">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.263 5.633L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </span> @build_w_Femi
+        </span> X
       </a>
-      <a href="mailto:techbyfemi@gmail.com" class="social-link" style="--s-color:#e2e8f0;">
+      <a href="mailto:techbyfemi@gmail.com" class="social-link" aria-label="Email" style="--s-color:#e2e8f0;">
         <span class="social-icon">
           <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor">
             <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-.904.732-1.636 1.636-1.636h.749L12 10.73l9.615-6.909h.749A1.636 1.636 0 0 1 24 5.457z"/>
           </svg>
         </span> techbyfemi@gmail.com
       </a>
-      <a href="https://www.linkedin.com/in/sanusi-ibrahim-548067380?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="social-link" style="--s-color:#0a66c2;">
+      <a href="https://www.linkedin.com/in/sanusi-ibrahim-548067380?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="social-link" aria-label="LinkedIn" style="--s-color:#ffffff;">
         <span class="social-icon">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         </span> LinkedIn
@@ -1352,9 +1385,16 @@
 
 <!-- FOOTER -->
 <footer>
-  <span>© 2026 Femi · Shipping production grade AI-backend systems</span>
-  <span><a href="https://x.com/build_w_Femi" target="_blank">@build_w_Femi</a></span>
+  <span>© 2027 Sanusi Ibrahim</span>
+  <span><a href="https://x.com/build_w_Femi" target="_blank" rel="noreferrer">X</a></span>
 </footer>
+</main>
+
+<div class="panel-nav" aria-label="Page controls">
+  <button id="panelPrev" aria-label="Previous screen">←</button>
+  <span class="panel-count" id="panelCount">01 / 03</span>
+  <button id="panelNext" aria-label="Next screen">→</button>
+</div>
 
 <script>
   history.scrollRestoration = 'manual';
@@ -1389,78 +1429,67 @@
   });
 
   /* ── MOBILE MENU TOGGLE ──────────────────────── */
-  const navToggle = document.getElementById('navToggle');
-  const mobileMenu = document.getElementById('mobileMenu');
-
-  function toggleMobileMenu() {
-    const isOpen = mobileMenu.classList.toggle('open');
-    navToggle.classList.toggle('open', isOpen);
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-    document.body.classList.toggle('menu-open', isOpen);
-  }
-
-  function closeMobileMenu() {
-    mobileMenu.classList.remove('open');
-    navToggle.classList.remove('open');
-    navToggle.setAttribute('aria-expanded', 'false');
-    document.body.classList.remove('menu-open');
-  }
-
-  navToggle.addEventListener('click', toggleMobileMenu);
-  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobileMenu));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileMenu(); });
-
-  /* ── HERO SLIDER ──────────────────────────────── */
+  /* ── HORIZONTAL PAGE NAVIGATION ──────────────── */
   (function () {
-    const track = document.getElementById('heroTrack');
-    const slides = Array.from(track.children);
-    const dots = Array.from(document.querySelectorAll('.hero-dot'));
-    const prevBtn = document.getElementById('heroPrev');
-    const nextBtn = document.getElementById('heroNext');
+    const panels = document.getElementById('panels');
+    const pages = Array.from(document.querySelectorAll('.page-panel'));
+    const counter = document.getElementById('panelCount');
     let current = 0;
+    let scrollTimer;
+    let wheelLock = false;
 
-    function updateControls() {
-      dots.forEach((d, i) => d.classList.toggle('active', i === current));
-      prevBtn.disabled = current === 0;
-      nextBtn.disabled = current === slides.length - 1;
+    function update() {
+      counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(pages.length).padStart(2, '0')}`;
+      document.getElementById('panelPrev').disabled = current === 0;
+      document.getElementById('panelNext').disabled = current === pages.length - 1;
     }
 
-    function goTo(i) {
-      current = Math.max(0, Math.min(slides.length - 1, i));
-      track.scrollTo({ left: slides[current].offsetLeft, behavior: 'smooth' });
-      updateControls();
+    function goTo(index) {
+      current = Math.max(0, Math.min(pages.length - 1, index));
+      panels.scrollTo({ left: pages[current].offsetLeft, behavior: 'smooth' });
+      update();
     }
 
-    prevBtn.addEventListener('click', () => goTo(current - 1));
-    nextBtn.addEventListener('click', () => goTo(current + 1));
-    dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+    document.getElementById('panelPrev').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('panelNext').addEventListener('click', () => goTo(current + 1));
 
-    let scrollTimeout;
-    track.addEventListener('scroll', () => {
-      clearTimeout(scrollTimeout);
-      scrollTimeout = setTimeout(() => {
-        const idx = Math.round(track.scrollLeft / track.clientWidth);
-        current = Math.max(0, Math.min(slides.length - 1, idx));
-        updateControls();
-      }, 100);
+    panels.addEventListener('scroll', () => {
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(() => {
+        current = Math.max(0, Math.min(pages.length - 1, Math.round(panels.scrollLeft / panels.clientWidth)));
+        update();
+      }, 90);
     }, { passive: true });
 
-    document.getElementById('hero').addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight') goTo(current + 1);
-      if (e.key === 'ArrowLeft') goTo(current - 1);
+    panels.addEventListener('wheel', event => {
+      if (document.getElementById('projectModal').classList.contains('open')) return;
+      if (event.target.closest('.contact-form')) return;
+      if (Math.abs(event.deltaY) > Math.abs(event.deltaX) && Math.abs(event.deltaY) > 8) {
+        event.preventDefault();
+        if (wheelLock) return;
+        wheelLock = true;
+        goTo(current + Math.sign(event.deltaY));
+        setTimeout(() => { wheelLock = false; }, 650);
+      }
+    }, { passive: false });
+
+    document.addEventListener('keydown', event => {
+      if (document.getElementById('projectModal').classList.contains('open')) return;
+      if (event.target.closest('input, textarea, button, a')) return;
+      if (event.key === 'ArrowRight' || event.key === 'PageDown') { event.preventDefault(); goTo(current + 1); }
+      if (event.key === 'ArrowLeft' || event.key === 'PageUp') { event.preventDefault(); goTo(current - 1); }
     });
 
     window.addEventListener('resize', () => goTo(current));
-
-    updateControls();
+    update();
   })();
 
   /* ── PROJECT FOLDER STACK + DETAIL MODAL ──────── */
   (function () {
     const projects = [
       {
-        id: 'rubix', accent: '#35e5a0', banner: 'rubix-landing.webp', badge: 'Live',
-        name: 'Rubix', problem: 'AI Boundary Engine · Repository Decomposition · Architecture Risk',
+        id: 'rubix', accent: '#ffffff', banner: 'rubix-landing.webp', badge: 'Live',
+        name: 'Rubix', cardNote: 'AI service boundary analysis', problem: 'AI Boundary Engine · Repository Decomposition · Architecture Risk',
         desc: `Rubix turns repository-level reasoning into a reviewable service boundary map. It identifies bounded contexts, traces dependencies and data ownership, scores extraction risk, and recommends which service boundary to extract first.`,
         stack: ['FastAPI', 'Python 3.14', 'React', 'LangGraph', 'Repository Analysis', 'Pydantic'],
         links: [
@@ -1471,8 +1500,8 @@
         ]
       },
       {
-        id: 'testgap', accent: '#8b82ff', banner: 'testgap-landing.webp', badge: 'Live',
-        name: 'TestGap Finder', problem: 'Python Test Coverage · Gap Prioritization · Verified Test Patches',
+        id: 'testgap', accent: '#ffffff', banner: 'testgap-landing.webp', badge: 'Live',
+        name: 'TestGap Finder', cardNote: 'Find and close Python test gaps', problem: 'Python Test Coverage · Gap Prioritization · Verified Test Patches',
         desc: `TestGap analyzes a Python repository's test baseline and coverage, ranks high-risk under-tested code, then drafts focused pytest tests. Candidate patches run in an isolated workspace and are available to review before they touch the original project.`,
         stack: ['FastAPI', 'Python', 'React', 'LangGraph', 'pytest', 'coverage.py'],
         links: [
@@ -1482,8 +1511,8 @@
         ]
       },
       {
-        id: 'langgraph-wa-agent', accent: '#00c8ff', banner: 'whatsapp-agent.webp', badge: 'Live',
-        name: 'LangGraph WhatsApp Sales & SOP Agent', problem: 'B2B AI Automation · Conversational Sales · Workflow Guardrails',
+        id: 'langgraph-wa-agent', accent: '#ffffff', banner: 'whatsapp-agent.webp', badge: 'Live',
+        name: 'LangGraph WhatsApp Sales & SOP Agent', cardNote: 'WhatsApp sales and support automation', problem: 'B2B AI Automation · Conversational Sales · Workflow Guardrails',
         desc: `An autonomous 24/7 WhatsApp Business sales agent built on LangGraph designed to turn manual business SOPs into working automated agents. The agent classifies customer intent, handles product/service enquiries, negotiates pricing within strict floor limits, and de-escalates customer complaints while enforcing legal and brand guardrails before sending any message.`,
         aiNote: {
           label: 'LangGraph Agent State Machine',
@@ -1501,8 +1530,8 @@
         ]
       },
       {
-        id: 'campuspay', accent: '#3b82f6', banner: 'campuspay.webp', badge: 'Live',
-        name: 'CampusPay', problem: 'Campus Fintech',
+        id: 'campuspay', accent: '#ffffff', banner: 'campuspay.webp', badge: 'Live',
+        name: 'CampusPay', cardNote: 'Campus Fintech', problem: 'Campus Fintech',
         desc: `A pre-paid campus payment platform that removes cash dependency and queue time from
           student-vendor transactions. Students fund a persistent virtual account, place orders,
           and lock payment in escrow; vendors get a guaranteed payment signal before they prepare
@@ -1516,8 +1545,8 @@
         ]
       },
       {
-        id: 'cmpdx', accent: '#00ff9d', banner: 'cmpdx.webp', badge: 'Live',
-        name: 'CMPDx', problem: 'Accountability · Productivity Tracking · AI Coach',
+        id: 'cmpdx', accent: '#ffffff', banner: 'cmpdx.webp', badge: 'Live',
+        name: 'CMPDx', cardNote: 'Squad accountability and streaks', problem: 'Accountability · Productivity Tracking · AI Coach',
         desc: `A squad-based accountability platform where daily progress is visible to everyone in your group —
           no hiding, no excuses. Members log tasks, maintain streaks, and compete on a live leaderboard.`,
         aiNote: {
@@ -1539,8 +1568,8 @@
         ]
       },
       {
-        id: 'gard', accent: '#ff6b35', banner: 'gardlanding2.webp', badge: 'Live',
-        name: 'GARD', problem: 'AI System · Contract Risk · Legal Automation',
+        id: 'gard', accent: '#ffffff', banner: 'gardlanding2.webp', badge: 'Live',
+        name: 'GARD', cardNote: 'AI-powered contract review', problem: 'AI System · Contract Risk · Legal Automation',
         desc: `An AI agent that reads freelance contracts and automatically flags hidden risks, unfair clauses,
           and payment traps — before you sign. Surfaces exactly what's wrong and why, with suggested
           replacement language for each flagged clause. Built for freelancers and agencies who can't afford
@@ -1553,8 +1582,8 @@
         ]
       },
       {
-        id: 'health-risk-api', accent: '#00c8ff', banner: 'apiland2.webp', badge: 'Live',
-        name: 'Health Risk API', problem: 'REST API · Automated Scoring · Health Tech',
+        id: 'health-risk-api', accent: '#ffffff', banner: 'apiland2.webp', badge: 'Live',
+        name: 'Health Risk API', cardNote: 'Automated health risk scoring', problem: 'REST API · Automated Scoring · Health Tech',
         desc: `A clinical-grade REST API that accepts patient vitals and lifestyle data, computes
           risk scores automatically, and returns structured, actionable health insights —
           ready to plug into any health or wellness product without building the intelligence layer from scratch.`,
@@ -1565,8 +1594,8 @@
         ]
       },
       {
-        id: 'eductar', accent: '#a78bfa', banner: 'eductar-landing.webp', badge: 'Live',
-        name: 'Eductar', problem: 'Document Automation · AI Pipeline · PDF Processing',
+        id: 'eductar', accent: '#ffffff', banner: 'eductar-landing.webp', badge: 'Live',
+        name: 'Eductar', cardNote: 'AI-powered study material', problem: 'Document Automation · AI Pipeline · PDF Processing',
         desc: `An AI-powered educational platform that ingests PDF lecture notes and restructures their content
           through Bloom's Taxonomy — turning raw slides into progressive, pedagogically sound learning material.
           Features multi-model LLM fallback chains, vision model support for scanned pages, and chunked processing.`,
@@ -1623,7 +1652,7 @@
                 <span class="folder-name">${p.name}</span>
                 <span class="project-badge badge-live">${p.badge}</span>
               </div>
-              <p class="folder-problem">${p.problem}</p>
+              <p class="folder-problem">${p.cardNote}</p>
             </div>
             <div class="folder-open-hint">tap to open</div>
           </div>`;
@@ -1806,38 +1835,6 @@
     });
   })();
 
-  /* ── SMOOTH SCROLL WITH NAV OFFSET ──────────── */
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', function (e) {
-      const target = document.querySelector(this.getAttribute('href'));
-      if (!target) return;
-      e.preventDefault();
-      const navH = document.querySelector('nav').offsetHeight;
-      const top = target.getBoundingClientRect().top + window.scrollY - navH;
-      window.scrollTo({ top, behavior: 'smooth' });
-    });
-  });
-
-  /* ── ACTIVE NAV LINK ON SCROLL ───────────────── */
-  const sections = document.querySelectorAll('section[id]');
-  const navAnchors = document.querySelectorAll('.nav-links a, .mobile-menu-links a');
-  const navH = document.querySelector('nav').offsetHeight;
-
-  function onScroll() {
-    let current = '';
-    sections.forEach(sec => {
-      if (window.scrollY >= sec.offsetTop - navH - 20) {
-        current = sec.id;
-      }
-    });
-    navAnchors.forEach(a => {
-      a.style.color = a.getAttribute('href') === `#${current}`
-        ? 'var(--accent)'
-        : '';
-    });
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true });
 </script>
 </body>
 </html>
