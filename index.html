@@ -1551,7 +1551,7 @@
       },
       {
         id: 'langgraph-wa-agent', accent: '#ffffff', banner: 'whatsapp-agent.webp', badge: 'Live',
-        name: 'LangGraph WhatsApp Sales & SOP Agent', cardNote: 'WhatsApp sales and support automation', problem: 'B2B AI Automation · Conversational Sales · Workflow Guardrails',
+        name: 'LangGraph WhatsApp Sales & SOP Agent', folderName: 'WhatsApp Agent', cardNote: 'Sales automation', problem: 'B2B AI Automation · Conversational Sales · Workflow Guardrails',
         desc: `An autonomous 24/7 WhatsApp Business sales agent built on LangGraph designed to turn manual business SOPs into working automated agents. The agent classifies customer intent, handles product/service enquiries, negotiates pricing within strict floor limits, and de-escalates customer complaints while enforcing legal and brand guardrails before sending any message.`,
         aiNote: {
           label: 'LangGraph Agent State Machine',
@@ -1689,7 +1689,7 @@
             <div class="folder-cover"><img src="${p.banner}" alt="${p.name}" loading="lazy" decoding="async" /></div>
             <div class="folder-info">
               <div class="folder-info-top">
-                <span class="folder-name">${p.name}</span>
+                <span class="folder-name">${p.folderName || p.name}</span>
                 <span class="project-badge badge-live">${p.badge}</span>
               </div>
               <p class="folder-problem">${p.cardNote}</p>
@@ -1760,7 +1760,9 @@
       dragging = true;
       startX = e.clientX;
       startY = e.clientY;
-      stackEl.setPointerCapture(e.pointerId);
+      const card = e.target.closest('.folder-card');
+      if (card) card.setPointerCapture(e.pointerId);
+      else stackEl.setPointerCapture(e.pointerId);
       e.stopPropagation();
     });
     stackEl.addEventListener('pointerup', (e) => {
@@ -1769,6 +1771,7 @@
       const dx = e.clientX - startX, dy = e.clientY - startY;
       if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
         suppressClick = true;
+        setTimeout(() => { suppressClick = false; }, 500);
         dx < 0 ? next() : prev();
       }
       e.stopPropagation();
