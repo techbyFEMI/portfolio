@@ -597,6 +597,9 @@
     position: relative;
     height: 460px;
     touch-action: pan-y;
+    overscroll-behavior-x: contain;
+    user-select: none;
+    -webkit-user-select: none;
   }
 
   .folder-card {
@@ -1061,7 +1064,6 @@
     .hero-nav-arrow { display: none; }
     .resume-facts { grid-template-columns: 1fr 1fr; }
     .folder-stack { height: 400px; }
-    .folder-nav-arrow { display: none; }
     .project-modal-nav { display: none; }
   }
   @media (min-width: 641px) {
@@ -1188,11 +1190,11 @@
     #hero .resume-slide-inner { padding-inline: 1.35rem; }
     #work-panel { justify-content: flex-start; padding: 1.2rem 1rem 3.8rem; }
     .work-panel-inner { gap: .9rem; }
-    #projects .section-header { margin-bottom: .35rem; }
+    #projects .section-header { margin-bottom: .55rem; }
     #projects .section-title { font-size: 1.5rem; }
     .folder-stack { height: min(43vh, 320px); min-height: 250px; }
-    .folder-stage { max-width: min(100%, 370px); margin-top: .9rem; }
-    .folder-controls { margin-top: .8rem; }
+    .folder-stage { max-width: min(100%, 370px); margin-top: 1rem; }
+    .folder-controls { margin-top: .85rem; }
     #stack .section-header { margin-bottom: .1rem; }
     #stack .section-title { font-size: 1.35rem; }
     .stack-marquee { padding: .4rem 0; }
@@ -1609,6 +1611,7 @@
 
     let order = projects.map((_, i) => i);   // order[0] = index of front project
     let introDone = false;
+    let suppressClick = false;
 
     const stackEl = document.getElementById('folderStack');
     const dotsEl = document.getElementById('folderDots');
@@ -1659,7 +1662,13 @@
       }).join('');
 
       Array.from(stackEl.children).forEach(card => {
-        card.addEventListener('click', () => {
+        card.addEventListener('click', (event) => {
+          if (suppressClick) {
+            event.preventDefault();
+            event.stopPropagation();
+            suppressClick = false;
+            return;
+          }
           const idx = Number(card.dataset.id);
           if (order[0] === idx) {
             openModal(idx);
@@ -1709,15 +1718,25 @@
 
     // swipe support
     let startX = 0, startY = 0, dragging = false;
-    stackEl.addEventListener('pointerdown', (e) => { dragging = true; startX = e.clientX; startY = e.clientY; });
+    stackEl.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      dragging = true;
+      startX = e.clientX;
+      startY = e.clientY;
+      stackEl.setPointerCapture(e.pointerId);
+      e.stopPropagation();
+    });
     stackEl.addEventListener('pointerup', (e) => {
       if (!dragging) return;
       dragging = false;
       const dx = e.clientX - startX, dy = e.clientY - startY;
       if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        suppressClick = true;
         dx < 0 ? next() : prev();
       }
+      e.stopPropagation();
     });
+    stackEl.addEventListener('pointercancel', () => { dragging = false; });
 
     // ── Detail modal ──
     function renderModal(idx) {
